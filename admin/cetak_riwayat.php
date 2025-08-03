@@ -99,7 +99,7 @@ function format_indo($date)
     <table width="100%" border="1" cellspacing="5pt" cellpadding="5pt" style='font-family:times new roman; border-collapse: collapse;'>
         <tr>
             <th width="5%">No</th>
-            <th width="15%">ID Pesanan</th>
+            <th width="15%">Kode Pesanan</th>
             <th width="15%">Tanggal Pesan</th>
             <th width="20%">Produk</th>
             <th width="10%">Qty</th>
